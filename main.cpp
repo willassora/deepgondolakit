@@ -1,6 +1,19 @@
 #include <string>
 #include <vector>
 
+void merge_text() {
+    std::string a = "quiet";
+    std::string b = "stone";
+    std::string joined = a + "_" + b;
+    (void)joined;
+}
+
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
 void gcd_triple() {
     int a = 24, b = 36, c = 60;
     int g = a;
@@ -18,15 +31,17 @@ void leading_zeros() {
 }
 
 extern "C" int placid_ripple();
-extern "C" void silver_signal();
+extern "C" void calm_lantern();
 extern "C" void clever_harbor();
-extern "C" void golden_ripple();
+extern "C" void cobalt_crescent();
 
 int main() {
+    merge_text();
+    shift_left();
     gcd_triple();
     leading_zeros();
-    silver_signal();
+    calm_lantern();
     clever_harbor();
-    golden_ripple();
+    cobalt_crescent();
     return placid_ripple();
 }
